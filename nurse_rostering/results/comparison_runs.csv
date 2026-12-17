@@ -1,0 +1,33 @@
+algo,seed,time_s,work,backtracks,timed_out,valid,hard,soft,scope
+Backtracking,-,0.0003,36,1,False,True,0,1945,1 week
+GA,0,0.066,740,,,True,0,1500,1 week
+MA,0,2.91,27805,,,True,0,1280,1 week
+GA (same evals),0,2.505,27812,,,True,0,1270,1 week
+GA,1,0.067,740,,,True,0,1505,1 week
+MA,1,3.251,29053,,,True,0,1245,1 week
+GA (same evals),1,2.635,29054,,,True,0,1225,1 week
+GA,2,0.067,740,,,True,0,1790,1 week
+MA,2,2.96,28830,,,True,0,1255,1 week
+GA (same evals),2,2.649,28838,,,True,0,1385,1 week
+GA,3,0.071,740,,,True,0,1915,1 week
+MA,3,3.037,29792,,,True,0,1190,1 week
+GA (same evals),3,2.709,29792,,,True,0,1295,1 week
+GA,4,0.068,740,,,True,0,1845,1 week
+MA,4,3.128,31241,,,True,0,1230,1 week
+GA (same evals),4,2.812,31232,,,True,0,1335,1 week
+Backtracking,-,0.0007,143,3,False,True,0,6760,4 weeks
+GA,0,0.203,740,,,True,0,5545,4 weeks
+MA,0,9.758,30637,,,True,0,3935,4 weeks
+GA (same evals),0,8.317,30638,,,True,0,3750,4 weeks
+GA,1,0.202,740,,,True,0,5645,4 weeks
+MA,1,10.164,31958,,,True,0,3650,4 weeks
+GA (same evals),1,8.694,31952,,,True,0,3890,4 weeks
+GA,2,0.205,740,,,True,0,5615,4 weeks
+MA,2,10.255,32819,,,True,0,3675,4 weeks
+GA (same evals),2,8.802,32816,,,True,0,3580,4 weeks
+GA,3,0.207,740,,,False,1,5360,4 weeks
+MA,3,9.837,31810,,,True,0,3620,4 weeks
+GA (same evals),3,8.403,31808,,,True,0,3850,4 weeks
+GA,4,0.204,740,,,True,0,5575,4 weeks
+MA,4,10.031,32390,,,True,0,3795,4 weeks
+GA (same evals),4,8.654,32384,,,True,0,3945,4 weeks

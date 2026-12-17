@@ -1,0 +1,8 @@
+algo,seed,time_s,work,backtracks,timed_out,valid,hard,soft,factor,nurses,cells
+Backtracking,-,0.0006,143,3,False,True,0,6760,1,5,140
+Backtracking,-,0.0019,294,14,False,True,0,13115,2,10,280
+Backtracking,-,0.0131,564,4,False,True,0,25125,4,20,560
+Backtracking,-,0.0427,1278,158,False,True,0,50430,8,40,1120
+Backtracking,-,0.5019,37091,34851,False,True,0,100810,16,80,2240
+Backtracking,-,20.0004,1220154,1219209,True,False,,,24,120,3360
+Backtracking,-,20.0003,890023,888758,True,False,,,32,160,4480

@@ -1,0 +1,20 @@
+WEEK_DATA
+n005w4-custom
+
+REQUIREMENTS
+Early HeadNurse (1,1) (0,0) (0,0) (0,0) (0,0) (0,0) (1,1)
+Early Nurse (0,1) (1,1) (1,1) (1,1) (1,1) (1,1) (1,1)
+Late HeadNurse (0,0) (0,0) (0,0) (1,1) (0,0) (0,0) (1,1)
+Late Nurse (1,1) (1,1) (1,1) (1,1) (1,1) (0,1) (1,1)
+Night HeadNurse (1,1) (0,0) (1,1) (0,0) (1,1) (0,0) (0,0)
+Night Nurse (1,1) (0,1) (0,1) (1,1) (1,1) (1,1) (1,1)
+
+
+OnCall HeadNurse (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0)
+OnCall Nurse (0,1) (1,1) (0,1) (0,1) (0,2) (0,1) (0,2)
+
+SHIFT_OFF_REQUESTS = 4
+Nguyen Late Tue 
+Andrea Any Wed 
+Sara Early Thu 
+Sara Night Thu

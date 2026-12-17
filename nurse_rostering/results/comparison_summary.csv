@@ -1,0 +1,9 @@
+scope,algo,runs,valid,soft_mean,soft_std,soft_min,time_mean,work_mean
+1 week,Backtracking,1,1,1945,0.0,1945,0.0003,36
+1 week,GA,5,5,1711,174.8,1500,0.0678,740
+1 week,MA,5,5,1240,29.8,1190,3.0572,29344
+1 week,GA (same evals),5,5,1302,54.7,1225,2.662,29346
+4 weeks,Backtracking,1,1,6760,0.0,6760,0.0007,143
+4 weeks,GA,5,4,5548,100.0,5360,0.2042,740
+4 weeks,MA,5,5,3735,116.3,3620,10.009,31923
+4 weeks,GA (same evals),5,5,3803,128.4,3580,8.574,31920
